@@ -1,0 +1,16 @@
+
+package minecraftbyexample.mbe10_item_simple;
+
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.Item;
+
+public class ItemSimple extends Item
+{
+  static private final int MAXIMUM_NUMBER_OF_WOOD = 6; // maximum stack size
+  public ItemSimple()
+  {
+    super(new Item.Properties().maxStackSize(MAXIMUM_NUMBER_OF_WOOD).group(ItemGroup.MISC) he item will appear on the Miscellaneous tab in creative
+    );
+  }
+}
+*// IMPORTING THE CODE FROM MINECRAFT INVENTORY AND MAKING THE THE MAX STACK ONLY 6 PIECES OF WOOD
